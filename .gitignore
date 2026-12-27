@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+output_v3/
+logs/
+_tmp_work/
+figs/
